@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+    text-align:center;
+}
+
+.hero{
+    padding:80px 20px;
+}
+
+h1{
+    font-size:3rem;
+}
+
+.subtitle{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.card{
+    max-width:900px;
+    margin:auto;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding:30px;
+    border-radius:20px;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:white;
+    color:#ff4d6d;
+    padding:20px;
+    border-radius:15px;
+    min-width:100px;
+}
+
+.number{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.gallery img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    margin:10px;
+}
+
+footer{
+    margin:50px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<h1>🎂 Happy Birthday My Future Wife ❤️</h1>
+
+<p class="subtitle">
+To the most beautiful woman in my life,
+thank you for making every day special.
+</p>
+
+<div class="card">
+
+<h2>💌 A Message For You</h2>
+
+<p style="line-height:2;text-align:justify">
+
+Happy Birthday Sayang ❤️
+
+Hari ini adalah hari yang sangat istimewa kerana pada hari inilah lahirnya insan yang paling bermakna dalam hidup saya.
+
+Terima kasih kerana sentiasa ada bersama saya dalam setiap suka dan duka. Terima kasih kerana menerima segala kekurangan saya dan sentiasa menjadi sumber kekuatan serta kebahagiaan saya.
+
+Tidak lama lagi, Insya-Allah pada 8 Ogos 2026, kita akan melangkah ke fasa baharu sebagai suami dan isteri. Saya tidak sabar untuk menghalalkan awak, membina keluarga bersama awak, dan mengharungi seluruh perjalanan hidup bersama awak.
+
+Semoga Allah sentiasa menjaga awak, mempermudahkan segala urusan awak, mengurniakan kesihatan yang baik, rezeki yang melimpah ruah dan kebahagiaan yang tidak berpenghujung.
+
+I love you more than words can describe and I cannot wait to call you my wife.
+
+❤️ Forever Yours ❤️
+
+</p>
+
+<h2>💍 Countdown To Our Wedding</h2>
+
+<div class="countdown">
+<div class="box">
+<div id="days" class="number">0</div>
+Days
+</div>
+
+<div class="box">
+<div id="hours" class="number">0</div>
+Hours
+</div>
+
+<div class="box">
+<div id="minutes" class="number">0</div>
+Minutes
+</div>
+
+<div class="box">
+<div id="seconds" class="number">0</div>
+Seconds
+</div>
+</div>
+
+</div>
+
+<footer>
+<h2>❤️ See You On 08.08.2026 ❤️</h2>
+<p>Your Future Husband 💍</p>
+</footer>
+
+<script>
+
+const weddingDate = new Date("August 8, 2026 00:00:00").getTime();
+
+setInterval(function(){
+
+const now = new Date().getTime();
+
+const distance = weddingDate - now;
+
+document.getElementById("days").innerHTML =
+Math.floor(distance/(1000*60*60*24));
+
+document.getElementById("hours").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("minutes").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("seconds").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+
+},1000);
+
+</script>
+
+</body>
+</html>
